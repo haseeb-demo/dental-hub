@@ -1,0 +1,9 @@
+# /Dental Hub/
+
+Canonical Origin: https://haseeb-demo.github.io/dental-hub
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dental-hub/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dental-hub/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dental-hub/robots.txt): Crawler rules and permissions.
